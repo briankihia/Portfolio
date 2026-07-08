@@ -6,7 +6,7 @@ export default function Experience() {
   return (
     <section id="experience" className="border-b border-[var(--line)]">
       <div className="mx-auto max-w-6xl px-6 py-20 md:px-10">
-        <Eyebrow className="mb-4">03 · Engineering Experience</Eyebrow>
+        <Eyebrow className="mb-4">02 · Engineering Experience</Eyebrow>
         <h2 className="max-w-2xl font-serif text-3xl font-medium leading-tight text-[var(--ink)] md:text-4xl">
           Four-plus years shipping production systems.
         </h2>

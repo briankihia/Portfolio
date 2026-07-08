@@ -9,7 +9,7 @@ export default function Products() {
   return (
     <section id="products" className="border-b border-[var(--line)]">
       <div className="mx-auto max-w-6xl px-6 py-20 md:px-10">
-        <Eyebrow className="mb-4">04 · Systems in Production</Eyebrow>
+        <Eyebrow className="mb-4">03 · Systems in Production</Eyebrow>
         <h2 className="max-w-2xl font-serif text-3xl font-medium leading-tight text-[var(--ink)] md:text-4xl">
           Two systems, built end to end.
         </h2>

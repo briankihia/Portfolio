@@ -24,11 +24,10 @@ export const THEME = {
 export const SECTIONS = [
   { n: "00", label: "Intro", href: "#top" },
   { n: "01", label: "Background", href: "#background" },
-  { n: "02", label: "Field Notes", href: "#field-notes" },
-  { n: "03", label: "Experience", href: "#experience" },
-  { n: "04", label: "Systems", href: "#products" },
-  { n: "05", label: "Toolkit", href: "#toolkit" },
-  { n: "06", label: "Contact", href: "#contact" },
+  { n: "02", label: "Experience", href: "#experience" },
+  { n: "03", label: "Systems", href: "#products" },
+  { n: "04", label: "Toolkit", href: "#toolkit" },
+  { n: "05", label: "Contact", href: "#contact" },
 ];
 
 export const DISCIPLINES = [
@@ -59,8 +58,8 @@ export const ROLES = [
   {
     roman: "I",
     title: "Founder & Lead Engineer",
-    org: "Systiq · Nairobi",
-    period: "2024 — Present",
+    org: "Systiq Solutions · Nairobi",
+    period: "Feb 2026 — Present",
     summary:
       "Lead the architecture and build of Systiq's enterprise systems end to end — from predictive infrastructure monitoring to institutional AI knowledge engines — while running the firm's engineering practice.",
     highlights: [
@@ -78,6 +77,66 @@ export const ROLES = [
   },
   {
     roman: "II",
+    title: "Application Developer",
+    org: "ICT Authority · Internship",
+    period: "Jun 2025 — Aug 2025",
+    summary:
+      "Engineered scalable backend APIs and application architectures utilizing Django REST Framework. Focused on robust software design patterns, query optimization, and structured database schema design to support public service digital infrastructure.",
+    highlights: [
+      {
+        label: "Django REST Services",
+        detail: "Built secure REST endpoints with thorough schema validation, serving state-level services with optimal latency.",
+        stat: "DRF & Python",
+      },
+      {
+        label: "Software Design Spec",
+        detail: "Drafted modular component specs before implementation to ensure clean separations of concerns.",
+        stat: "Process-driven",
+      },
+    ],
+  },
+  {
+    roman: "III",
+    title: "Full Stack Engineer",
+    org: "Merxpress E-marketplace Mall · Part-time",
+    period: "Feb 2025 — Jul 2025",
+    summary:
+      "Built and maintained multi-vendor e-commerce platform modules using .NET Framework and Microsoft SQL Server. Optimized relational databases and web endpoints to handle high-concurrency client transactions.",
+    highlights: [
+      {
+        label: ".NET Infrastructure",
+        detail: "Maintained and scaled core backend logic for billing and storefront routing.",
+        stat: ".NET & C#",
+      },
+      {
+        label: "Database Optimization",
+        detail: "Wrote stored procedures and optimized relational schemas in MS SQL Server for low-latency listings.",
+        stat: "SQL Server",
+      },
+    ],
+  },
+  {
+    roman: "IV",
+    title: "Information Technology",
+    org: "RCMRD · Internship",
+    period: "Sep 2024 — Jan 2025",
+    summary:
+      "Handled deployment, system administration, and infrastructure scaling. Managed team tasks, troubleshot hardware systems, and maintained regional resource mapping database systems.",
+    highlights: [
+      {
+        label: "System Reliability",
+        detail: "Diagnosed and resolved hardware/network failures on live servers to keep mapping services online.",
+        stat: "Infrastructure",
+      },
+      {
+        label: "Team Support",
+        detail: "Coordinated technical tasks and resolved user issues across regional mapping departments.",
+        stat: "Team Operations",
+      },
+    ],
+  },
+  {
+    roman: "V",
     title: "Full-Stack Engineer",
     org: "Independent · Nairobi",
     period: "2022 — 2024",

@@ -3,7 +3,6 @@ import { THEME } from "./constants/portfolioData";
 import Masthead from "./components/sections/Masthead";
 import Hero from "./components/sections/Hero";
 import Background from "./components/sections/Background";
-import FieldNotes from "./components/sections/FieldNotes";
 import Experience from "./components/sections/Experience";
 import Products from "./components/sections/Products";
 import Toolkit from "./components/sections/Toolkit";
@@ -31,7 +30,6 @@ export default function App() {
       <Masthead dark={dark} setDark={setDark} />
       <Hero />
       <Background />
-      <FieldNotes />
       <Experience />
       <Products />
       <Toolkit />

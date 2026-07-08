@@ -6,7 +6,7 @@ export default function Toolkit() {
   return (
     <section id="toolkit" className="border-b border-[var(--line)]">
       <div className="mx-auto max-w-6xl px-6 py-20 md:px-10">
-        <Eyebrow className="mb-4">05 · Technical Toolkit</Eyebrow>
+        <Eyebrow className="mb-4">04 · Technical Toolkit</Eyebrow>
         <h2 className="max-w-2xl font-serif text-3xl font-medium leading-tight text-[var(--ink)] md:text-4xl">
           The stack under the hood.
         </h2>
