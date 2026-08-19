@@ -11,11 +11,10 @@ export default function Products() {
       <div className="mx-auto max-w-6xl px-6 py-20 md:px-10">
         <Eyebrow className="mb-4">03 · Systems in Production</Eyebrow>
         <h2 className="max-w-2xl font-serif text-3xl font-medium leading-tight text-[var(--ink)] md:text-4xl">
-          Two systems, built end to end.
+          Systems & Architectures.
         </h2>
         <p className="mt-4 max-w-xl text-sm leading-relaxed text-[var(--ink-muted)]">
-          Infrastructure and intelligence — one keeps a platform running,
-          the other keeps an organization's knowledge queryable.
+          Infrastructure, enterprise intelligence, client platforms, and security-focused systems built end to end.
         </p>
 
         <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
@@ -53,14 +52,20 @@ export default function Products() {
                 ))}
               </div>
 
-              <a
-                href={p.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-6 inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-widest text-[var(--ink)] transition-colors duration-200 hover:text-[var(--accent)]"
-              >
-                View project <ArrowUpRight size={13} />
-              </a>
+              {p.url ? (
+                <a
+                  href={p.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-6 inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-widest text-[var(--ink)] transition-colors duration-200 hover:text-[var(--accent)]"
+                >
+                  View project <ArrowUpRight size={13} />
+                </a>
+              ) : (
+                <div className="mt-6 font-mono text-[11px] uppercase tracking-widest text-[var(--ink-muted)] opacity-60">
+                  {p.status.includes("Confidential") ? "Confidential Architecture" : "Client System"}
+                </div>
+              )}
             </PlateFrame>
           ))}
         </div>

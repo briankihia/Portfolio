@@ -61,7 +61,7 @@ export const ROLES = [
     org: "Systiq Solutions · Nairobi",
     period: "Feb 2026 — Present",
     summary:
-      "Lead the architecture and build of Systiq's enterprise systems end to end — from predictive infrastructure monitoring to institutional AI knowledge engines — while running the firm's engineering practice.",
+      "Lead the architecture and build of Systiq's enterprise systems end to end — spanning predictive infrastructure monitoring, AI knowledge engines, real estate & errand automation tools, and confidential security platforms.",
     highlights: [
       {
         label: "Predictive Logistics Monitor",
@@ -72,6 +72,26 @@ export const ROLES = [
         label: "Kuzana Brain",
         detail: "Institutional RAG knowledge engine built for a hackathon bounty and hardened into live production use.",
         stat: "Build54 Winner",
+      },
+      {
+        label: "Security-Focused Ticketing Platform",
+        detail: "Next-generation event & entry ticketing architecture built with enhanced security layers.",
+        stat: "Confidential · In Talks",
+      },
+      {
+        label: "Attendance System",
+        detail: "Attendance management infrastructure for tracking presence and organization logs.",
+        stat: "Confidential · In Talks",
+      },
+      {
+        label: "Property Management System",
+        detail: "End-to-end management portal built for real estate clients to streamline lease tracking, tenant operations, and property workflows.",
+        stat: "Client Delivery",
+      },
+      {
+        label: "Errands & Task Automation System",
+        detail: "Task dispatch and operations engine built for clients to automate daily errands, task tracking, and fulfillment workflows.",
+        stat: "Client Delivery",
       },
     ],
   },
@@ -145,8 +165,8 @@ export const ROLES = [
     highlights: [
       {
         label: "Full-Stack Foundations",
-        detail: "EDIT: name the specific systems or clients from this period — e.g. number of applications shipped, stack used, or scale served.",
-        stat: "EDIT: add detail",
+        detail: "Architected and delivered custom full-stack web applications, database schemas, and API services for early clients.",
+        stat: "Web & Infrastructure",
       },
       {
         label: "System Design Discipline",
@@ -179,6 +199,50 @@ export const PRODUCTS = [
     stack: ["Next.js", "React", "FastAPI", "RAG", "Vector Databases", "Claude & Gemini APIs"],
     accent: "#8C4A2E",
     url: "https://kuzana-v2.vercel.app/",
+  },
+  {
+    plate: "B.03",
+    name: "Security-Focused Ticketing Platform",
+    tagline: "Next-generation event & entry ticketing architecture built with enhanced security layers.",
+    role: "Systems Architect",
+    period: "In Development",
+    status: "In Talks / Development (Confidential)",
+    stack: ["Security Protocols", "REST APIs", "Access Control"],
+    accent: "#5B4A78",
+    url: null,
+  },
+  {
+    plate: "B.04",
+    name: "Attendance System",
+    tagline: "Attendance management infrastructure for tracking presence and organization logs.",
+    role: "Full-Stack Engineer",
+    period: "In Development",
+    status: "In Talks / Development (Confidential)",
+    stack: ["Real-time Verification", "Backend API", "Database Management"],
+    accent: "#3B6E58",
+    url: null,
+  },
+  {
+    plate: "B.05",
+    name: "Property Management System",
+    tagline: "End-to-end management portal built for real estate clients to streamline lease tracking, tenant operations, and property workflows.",
+    role: "Full-Stack Architect",
+    period: "Client Project",
+    status: "Delivered · Client Project",
+    stack: ["React", "Django", "Database Optimization", "Workflow Automation"],
+    accent: "#7C5A37",
+    url: null,
+  },
+  {
+    plate: "B.06",
+    name: "Errands & Task Automation System",
+    tagline: "Task dispatch and operations engine built for clients to automate daily errands, task tracking, and fulfillment workflows.",
+    role: "Full-Stack Engineer",
+    period: "Client Project",
+    status: "Delivered · Client Project",
+    stack: ["Task Scheduling", "REST APIs", "Workflow Automation", "State Machines"],
+    accent: "#8C3E3E",
+    url: null,
   },
 ];
 
